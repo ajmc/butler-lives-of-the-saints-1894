@@ -1,5 +1,7 @@
 # Lives of the Saints, with Reflections for Every Day in the Year (Benziger, 1894)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24762075.svg)](https://doi.org/10.5281/zenodo.24762075)
+
 The short lives of the saints, with a reflection for each day, from the one-volume *Lives of the Saints* compiled from Alban Butler and published by Benziger Brothers: 400 lives in the order of the year.
 
 Prepared by Andrew McAlorum ([ORCID 0009-0001-0877-2043](https://orcid.org/0009-0001-0877-2043)) for [Way of Saints](https://wayofsaints.com).
@@ -61,7 +63,7 @@ Spelling, capitals and punctuation are the book's.
 
 ## How to cite
 
-Use "Cite this repository" on GitHub, or the DOI on the release's Zenodo page. Please cite the original book as
+Use "Cite this repository" on GitHub, or the DOI [10.5281/zenodo.24762075](https://doi.org/10.5281/zenodo.24762075), which always leads to the latest version (this first release, v0.1, is [10.5281/zenodo.24762076](https://doi.org/10.5281/zenodo.24762076)). Please cite the original book as
 well, as given under Source.
 
 ## Corrections
